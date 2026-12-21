@@ -38,11 +38,13 @@ I'm a B.Tech AI & ML student at the **Faculty of Technology, University of Delhi
 
 I'm comfortable working across the stack: data cleaning and modeling in Python, front-end/mobile development in Flutter and JavaScript, and rapid prototyping under hackathon time constraints.
 
-📊 **350+ DSA problems solved** across LeetCode, GeeksforGeeks & Codeforces — Institute Rank **#9 (GFG)** at Faculty of Technology, DU. **700+ GitHub contributions** with consistent commit streaks. **10+ hackathons** completed across organizations including ISRO/Hack2skill, Adobe, and Logitech.
+📊 **350+ DSA problems solved** across LeetCode, GeeksforGeeks & Codeforces — Institute Rank **#9 (GFG)** at Faculty of Technology, DU. **950+ GitHub contributions** with consistent commit streaks. **10+ hackathons** completed across organizations including ISRO/Hack2skill, Adobe, and Logitech.
 
 🎯 **I'm currently open to research, collaboration, projects, and internship opportunities** — always excited to work on meaningful problems with great teams.
 
-🔬 **Currently researching on:** Smart Sustainability Platform — Leveraging AI for real-time environmental impact assessment.
+🔬 **Currently researching on:**
+- CarbonIQ: a waste carbon emission calculator that classifies waste photos and estimates their CO₂e.
+- Boot-to-Browser: a voice agent that lets visually impaired users operate a desktop by voice.
 
 ---
 
